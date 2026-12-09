@@ -37,7 +37,7 @@ namespace Adjustable_Ability_Cooldowns.Utilities
         public static float abilityResearchCommand = 3; //Days
         public static float abilityMarksmanCommand = 3; //Days
 
-        public static bool separatedAblilitiesIdeology = false;
+        public static bool separatedAblilitiesIdeology = true;
         public static bool notificationOnCooldownCompleteIdeology = true;
         public static void ExposeData()
         {

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Adjustable_Ability_Cooldowns")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+390426e6a2a00e5e00b6da5b5ae5634ef9015a5f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0c97cab755ebb55fc614904f8dcc137863ef1a42")]
 [assembly: System.Reflection.AssemblyProductAttribute("Adjustable_Ability_Cooldowns")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Adjustable_Ability_Cooldowns")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
