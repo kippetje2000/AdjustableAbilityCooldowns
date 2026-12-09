@@ -1,6 +1,7 @@
 ﻿using Adjustable_Ability_Cooldowns.Utilities;
 using HarmonyLib;
 using RimWorld;
+using System.Reflection;
 using UnityEngine;
 using Verse;
 
@@ -325,7 +326,7 @@ namespace Adjustable_Ability_Cooldowns
             {
                 ApplySettings();
                 Harmony harmony = new Harmony("KipsMods.AdjustableAbilityCooldowns");
-                harmony.PatchAll();
+                harmony.PatchAll(Assembly.GetExecutingAssembly());
             }
         }
     }
